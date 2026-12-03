@@ -1,0 +1,14 @@
+{
+  "name": "claude-org-roam",
+  "owner": {
+    "name": "RockyMeadow"
+  },
+  "plugins": [
+    {
+      "name": "org-roam",
+      "source": "./",
+      "description": "Keep standalone per-project knowledge vaults in Org-roam."
+    }
+  ],
+  "description": "Org-roam knowledge vault tooling for Claude Code."
+}

@@ -1,0 +1,16 @@
+{
+  "spaces": {
+    "personal": {
+      "notes": "~/org/roam",
+      "db": "~/.config/emacs/.local/cache/org-roam.db",
+      "mcp_server": "org-roam",
+      "policy": "Default space for anything without its own space."
+    },
+    "work": {
+      "notes": "~/work-notes",
+      "db": "~/.config/emacs/.local/cache/org-roam-work.db",
+      "mcp_server": "org-roam-work",
+      "policy": "Confidential. Local only: never add these notes to a git repository."
+    }
+  }
+}
