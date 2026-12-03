@@ -1,5 +1,5 @@
 {
-  "name": "claude-org-roam",
+  "name": "org-roam-agent-skill",
   "owner": {
     "name": "RockyMeadow"
   },
@@ -10,5 +10,5 @@
       "description": "Keep standalone per-project knowledge vaults in Org-roam."
     }
   ],
-  "description": "Org-roam knowledge vault tooling for Claude Code."
+  "description": "Org-roam knowledge vault tooling for coding agents."
 }

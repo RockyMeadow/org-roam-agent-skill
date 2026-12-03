@@ -8,7 +8,7 @@ description: Build and maintain a standalone project knowledge vault in the user
 Pick the space by project, before anything else. Never write one project's notes into
 another space.
 
-Spaces are defined on this machine in `~/.config/claude-org-roam/spaces.json`. List them
+Spaces are defined on this machine in `~/.config/org-roam-agent-skill/spaces.json`. List them
 (`scripts/roam.py` is in this skill's base directory):
 
 ```sh
@@ -20,7 +20,15 @@ Each space has a notes directory (`notes`), a database (`db`), an MCP server
 
 Never write secrets or personal data into a node. Before mapping a project that is
 confidential or belongs to a client, ask the user which space it may go in. If no space
-fits, ask before adding one to the config and registering its MCP server.
+fits, ask before adding one to the config and registering its MCP server. To get the
+registration command or config snippet for your agent (`claude`, `codex`, `cursor`
+or `opencode`):
+
+```sh
+python3 <skill-dir>/scripts/roam.py mcp <agent> <space>
+```
+
+It only prints. Ask the user before changing any agent config.
 
 ## Rules
 
@@ -114,7 +122,8 @@ fits, ask before adding one to the config and registering its MCP server.
 - A new node is invisible to search, `get_node` and `add_link` until you sync.
 - `create_node` writes only `:ID:` in the drawer, so the header is incomplete
   until you replace it. Keep the ID it generated.
-- If the tools are not loaded, restart Claude Code and check `claude mcp get <server>`.
+- Your agent may prefix these tool names with the server name. If the tools are not
+  loaded, check that the space's `mcp_server` is registered, then restart the agent.
 
 ## Order of work
 

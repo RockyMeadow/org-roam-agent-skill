@@ -1,12 +1,12 @@
 ;;; org-roam-spaces.el --- switch between org-roam spaces -*- lexical-binding: t; -*-
 
-;; Reads the same config as the Claude Code skill. In Doom: add
+;; Reads the same config as the agent skill. In Doom: add
 ;; (package! org-roam-ui) to packages.el, enable (org +roam), then
 ;; (load! "path/to/org-roam-spaces") from config.el.
 
 (require 'json)
 
-(defvar my/org-roam-spaces-file "~/.config/claude-org-roam/spaces.json")
+(defvar my/org-roam-spaces-file "~/.config/org-roam-agent-skill/spaces.json")
 
 (defun my/org-roam--spaces ()
   "Return the configured spaces as an alist of (NAME . PROPERTIES)."
